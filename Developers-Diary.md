@@ -15,3 +15,5 @@ From the tutorial, I have also created a _Volume Options Menu_ where the user ca
 <br>
 ### Next Steps
 This week I plan on finishing all menus and home splash-screens. I also plan on meeting with Cian to obtain assets/sprites for the game.
+
+# Entry 4 - _Week 6_ - October 15th, 2019
