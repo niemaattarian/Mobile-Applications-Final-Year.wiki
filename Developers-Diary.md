@@ -26,6 +26,6 @@ I added an in-game pause button which in-turn leads to an in-game pause menu. Th
 * The _Quit_ option navigates the user out of the game and back to the main menu screen.
 <br>
 I have also made the first attempt to the games home splash-screen where the user must 'press any key to begin' the game and enter the main menu.
-<br>
+
 ### Next Steps
 I will be beginning the in-game functionalities such as creation of player, movement and in-game physics.
