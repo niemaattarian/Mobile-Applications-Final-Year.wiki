@@ -29,3 +29,5 @@ I have also made the first attempt to the games home splash-screen where the use
 
 ### Next Steps
 I will be beginning the in-game functionalities such as creation of player, movement and in-game physics.
+
+# Entry 5 - _Week 6_ - October 16th, 2019
