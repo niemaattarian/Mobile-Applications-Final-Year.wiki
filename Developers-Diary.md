@@ -17,3 +17,15 @@ From the tutorial, I have also created a _Volume Options Menu_ where the user ca
 This week I plan on finishing all menus and home splash-screens. I also plan on meeting with Cian to obtain assets/sprites for the game.
 
 # Entry 4 - _Week 6_ - October 15th, 2019
+I added an in-game pause button which in-turn leads to an in-game pause menu. This menu is similar to the previous menu I created. It contains a _Resume_, _Volume_, _Restart_ and _Quit_ buttons.
+<br>
+<br>
+* The _Resume_ option allows the user to resume back to the same instance where the game was paused.
+* The _Volume_ option is exactly the same as the one presented on the home screen where the user can mute sound, change the music volume using a slider and go back to the pause menu.
+* The _Restart_ option resets the player to the beginning of the level.
+* The _Quit_ option navigates the user out of the game and back to the main menu screen.
+<br>
+I have also made the first attempt to the games home splash-screen where the user must 'press any key to begin' the game and enter the main menu.
+<br>
+### Next Steps
+I will be beginning the in-game functionalities such as creation of player, movement and in-game physics.
